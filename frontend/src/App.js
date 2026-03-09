@@ -1,6 +1,6 @@
 import React from 'react';
 
-export default function App() {
+function App() {
   return (
     <main style={{ fontFamily: 'Arial, sans-serif', padding: 24 }}>
       <h1>Rikkei Fullstack Sample</h1>
@@ -8,3 +8,5 @@ export default function App() {
     </main>
   );
 }
+
+export default App;

@@ -7,6 +7,7 @@ on:
 jobs:
   build-push-deploy:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout source
         uses: actions/checkout@v4
@@ -52,6 +53,7 @@ jobs:
           username: ${{ secrets.SERVER_USER }}
           key: ${{ secrets.SERVER_SSH_PRIVATE_KEY }}
           script: |
+            mkdir -p ${{ secrets.SERVER_APP_DIR }}
             cd ${{ secrets.SERVER_APP_DIR }}
             export DOCKERHUB_USERNAME=$DOCKERHUB_USERNAME
             export IMAGE_TAG=$IMAGE_TAG
